@@ -1,0 +1,47 @@
+Practical No. 4
+
+Aim: To create a simple HTML webpage that links one webpage to another using the <a> tag.
+
+Code for Page 1 (index.html):
+
+<HTML>
+
+<HEAD>
+
+<TITLE>HOME PAGE</TITLE>
+
+</HEAD>
+
+<BODY BGCOLOR="YELLOW">
+
+<H1>WELCOME TO MY WEBSITE</H1>
+
+<P>CLICK THE LINK BELOW TO GO TO THE NEXT PAGE</P>
+
+<A HREF="page2.html">GO TO PAGE 2</A>
+
+</BODY>
+
+</HTML>
+
+Code for Page 2 (page2.html):
+
+<HTML>
+
+<HEAD>
+
+<TITLE>PAGE 2</TITLE>
+
+</HEAD>
+
+<BODY BGCOLOR="LIGHTGREEN">
+
+<H1>THIS IS PAGE 2</H1>
+
+<P>YOU CAME HERE FROM THE HOME PAGE</P>
+
+<A HREF="index.html">BACK TO HOME</A>
+
+</BODY>
+
+</HTML>
