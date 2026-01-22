@@ -1,0 +1,59 @@
+Aim: To create a simple HTML webpage using <ol>, <ul>, and <li> tags with different type attributes to display a refreshment list, and apply a pink background color to the webpage.
+
+Code
+
+<html>
+
+<head>
+
+<title>Refreshment List</title>
+
+</head>
+
+<body Bgcolor="pink">
+
+<h2>Refreshment List</h2>
+
+<ol type="1">
+
+<i>Hot Drinks
+
+<ul type="disc">
+
+<i>Tea</li>
+
+<i>Coffee</li>
+
+</ul>
+
+</li>
+
+<i>Cold Drinks.
+
+<ul type="circle">
+
+<i>Juice</li>
+
+<i>Cold Coffee</li>
+
+</ul>
+
+</i>
+
+<i>Snacks
+
+<ul type="square">
+
+<i>Sandwich</li>
+
+<i>Biscuits</li>
+
+</ul>
+
+</I>
+
+<ol>
+
+</body>
+
+</html>
