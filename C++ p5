@@ -1,0 +1,39 @@
+Practical No. 5
+
+Aim: Write a C++ program to interchange (swap) two numbers using a function with call by value.
+
+Program:
+
+#include <iostream.h>
+
+#include <conio.h>
+
+ 
+{ int temp; temp = a; a = b; b = temp; cout << "\nInside swap function (after swapping):\n"; cout <<"a= " << a << "\n"; cout << "b = " << b << "\n";
+
+void main()
+
+{ 
+clrscr(); 
+
+int num1, num2; 
+cout << "Enter first number: "; 
+cin >> num1; 
+cout << "Enter second number:"; 
+cin >> num2;
+
+cout << "\nBefore calling swap function:\n";
+
+cout << "num1 ="<<num1 << "\n";
+
+cout << "num2 = " << num2 << "\n";
+
+swap(num1, num2); // call swap using call by value
+
+cout << "num2 = " << num2 << "\n";
+
+cout << "\nAfter calling swap function:\n";
+cout << "num1 ="<<num1 << "\n";
+cout << "num2 ="<<num2 <<"\n";
+getch(); // wait for key press
+}
