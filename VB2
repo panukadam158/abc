@@ -1,0 +1,29 @@
+Visual Basic - Practical No. 2
+
+Aim: Write a program in Visual Basic to calculate the area based on selection of given two shapes, i.e., Circle and Rectangle.
+
+Code:
+
+Dim r As Double
+
+Dim I As Double
+
+Dim w As Double
+
+Private Sub cmdCircle_Click()
+
+r = InputBox("Enter the radius") area= 3.14*r*r MsgBox("Area of Circle is " & area)
+
+End Sub
+
+Private Sub cmdRectangle_Click()
+
+I = InputBox("Enter the length") w = InputBox("Enter the width") area = 1* w MsgBox("Area of Rectangle is" & area)
+
+End Sub
+
+Private Sub cmdExit_Click()
+
+End
+
+End Sub
