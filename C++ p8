@@ -1,0 +1,43 @@
+Practical No. 8
+
+Aim: Write a program in C++ to perform function overloading using two classes.
+
+Program:
+
+#include <iostream.h>
+
+#include <conio.h>
+
+// First class class First {
+
+public: void show(int a)
+
+{ } cout << "First class - Number: " << a << "\n";
+
+void show(int a, int b)
+
+{ } cout << "First class - Sum: " << a + b << "\n";
+
+};
+
+// Second class class Second
+
+public: void display(char name[])
+
+{ cout << "Second class - Name:"<<name << "\n"; }
+
+void display(char name[], int age)
+
+{ cout << "Second class - Name: " << name << "Age: " << age << "\n"; }
+
+);
+
+void main()
+
+{ clrscr(); First f; Second s;
+
+f.show(10); f.show(5, 15); s.display("John");
+
+s.display("John", 18);
+
+getch();
