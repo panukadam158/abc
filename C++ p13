@@ -1,0 +1,65 @@
+Practical No. 13.
+
+Aim: Write a program in C++ using OOP to create a class fib with constructor, destructor, and a member function genfib(). Print a message when the object is created and when it is destroyed.
+
+Code:
+
+#include <iostream.h>
+
+#include <conio.h>
+
+class fib
+
+{
+
+public:
+
+fib() {
+
+cout << "Object is born\n";
+
+}
+
+void genfib()
+
+{
+
+inta 0, b 1, c, i;
+
+cout << a <<< " " <<b<<" ";
+
+for(i= 3; i <= 10; i++) {
+
+c=a+b;
+
+cout << C << " ";
+
+a = b;
+
+b = c;
+
+}
+
+cout << "\n";
+
+}
+
+-fib() {
+
+cout << "Object are destroyed...\n";
+
+}
+
+};
+
+void main() {
+
+clrscr();
+
+fib f
+
+f.genfib();
+
+getch();
+
+}
