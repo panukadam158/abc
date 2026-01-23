@@ -1,0 +1,25 @@
+Practical No. 3
+
+Aim: Write a C++ program to initialize an array of 10 integers and sort the array in ascending order using the Bubble Sort method. Display the original and sorted list.
+
+Program:
+
+#include <iostream.h> #include <conio.h> void main()
+
+clrscr(); int i, j, t, sort[10]; cout << "Enter the array elements"; for (i=0; i<10;i++) ( an >> sort[i];
+
+for (j = 0; j < 10; j++)
+
+for (i = 10; i > 0; i--) (
+
+if (sort[i-1] > sort[i])
+
+t=sort[i-1]; sort[i-1] = sort[i]; sort[i] = t
+
+ار
+
+cout << "Sorted array is:" <<endl; for (i=0; i<10; i++)
+
+cout << sort[i]<<endl;
+
+getch(); )
