@@ -1,0 +1,39 @@
+Visual Basic Practical No. 1
+
+Aim: Write a program in Visual Basic to find sum of any n numbers entered, using Do-While loop.
+
+Code:
+
+Dim a As Integer
+
+Dim b As Integer
+
+Dim n As Integer
+
+Private Sub cmdCalculate_Click()
+
+a = 1
+
+b=0
+
+n = Val(txtInput. Text)
+
+Do While a <= n
+
+b=b+a
+
+a = a + 1
+
+Loop
+
+txtOutput.Text = Str(b)
+
+End Sub
+
+Private Sub cmdClear_Click()
+
+txtInput.Text =
+
+txtOutput.Text =
+
+End Sub
